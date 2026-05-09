@@ -1,0 +1,16 @@
+{
+    "name": "your-vendor/php-http",
+    "description": "轻量级 PHP HTTP 客户端，基于 cURL 封装，无第三方依赖",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=7.3",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
